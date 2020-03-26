@@ -15,3 +15,4 @@
    ![](https://github.com/tung17/STM_DOC/blob/master/Images/GPIO/config_project1.PNG?raw=true)
   * Generate code
    ![](https://github.com/tung17/STM_DOC/blob/master/Images/GPIO/generate_code.PNG?raw=true)
+## Các chế độ khác tương tự
